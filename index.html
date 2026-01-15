@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NRI Services | Property • Care • Investments • Tax • Legal</title>
+
+  <style>
+    :root {
+      --primary: #8b0000;        /* Dark Red */
+      --secondary: #c62828;      /* Medium Red */
+      --accent: #ffd6d6;         /* Light Red */
+      --light: #f8f9fa;
+      --dark: #2b1b1b;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    /* Scrolling caption */
+    .scrolling-caption {
+      margin-top: 12px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .scrolling-caption span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scrollText 20s linear infinite;
+      font-size: 16px;
+      color: var(--accent);
+    }
+
+    @keyframes scrollText {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    nav button {
+      border: none;
+      background: none;
+      padding: 14px 18px;
+      font-size: 15px;
+      cursor: pointer;
+      color: var(--primary);
+      transition: all 0.3s ease;
+    }
+
+    nav button:hover,
+    nav button.active {
+      background: var(--accent);
+      border-radius: 20px;
+      color: var(--dark);
+    }
+
+    /* LAYOUT */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .tab-content {
+      display: none;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-top: 0;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    /* CONTACT DETAILS */
+    .contact-details {
+      background: var(--accent);
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .contact-details p {
+      margin: 10px 0;
+    }
+
+    .contact-details strong {
+      color: var(--primary);
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 40px;
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+      nav button {
+        font-size: 14px;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>NRI Professional Services – India</h1>
+  <div class="scrolling-caption">
+    <span>One-stop solution for NRIs: Property, Family Care, Investments, Tax & Legal</span>
+  </div>
+</header>
+
+<nav>
+  <button class="active" onclick="openTab('property')">Property Management</button>
+  <button onclick="openTab('investments')">Investments</button>
+  <button onclick="openTab('care')">Family / Elder Care</button>
+  <button onclick="openTab('tax')">Tax Compliance</button>
+  <button onclick="openTab('legal')">Legal Support</button>
+  <button onclick="openTab('contact')">Contact Us</button>
+</nav>
+
+<div class="container">
+
+  <div id="property" class="tab-content active">
+    <h2>Property Management for NRIs</h2>
+    <ul>
+      <li>Tenant screening & agreements</li>
+      <li>Rent collection & deposits</li>
+      <li>Maintenance & inspections</li>
+      <li>Utility bills & property tax</li>
+      <li>Legal compliance</li>
+    </ul>
+  </div>
+
+  <div id="investments" class="tab-content">
+    <h2>Investment Suggestions for NRIs</h2>
+    <ul>
+      <li>Mutual Funds</li>
+      <li>PMS & Advisory</li>
+      <li>ULIPs & NPS</li>
+      <li>Real Estate</li>
+    </ul>
+  </div>
+
+  <div id="care" class="tab-content">
+    <h2>Family & Elder Care Services</h2>
+    <ul>
+      <li>Daily assistance</li>
+      <li>Medical coordination</li>
+      <li>Emergency support</li>
+      <li>Companionship care</li>
+    </ul>
+  </div>
+
+  <div id="tax" class="tab-content">
+    <h2>Tax Compliance for NRIs</h2>
+    <ul>
+      <li>ITR filing</li>
+      <li>TDS refunds</li>
+      <li>DTAA support</li>
+      <li>Repatriation forms</li>
+    </ul>
+  </div>
+
+  <div id="legal" class="tab-content">
+    <h2>Legal Support Services</h2>
+    <ul>
+      <li>Property disputes</li>
+      <li>Inheritance matters</li>
+      <li>Family & matrimonial cases</li>
+      <li>Compliance support</li>
+    </ul>
+  </div>
+
+  <div id="contact" class="tab-content">
+    <h2>Contact Us</h2>
+    <div class="contact-details">
+      <p><strong>Name:</strong> Umesh</p>
+      <p><strong>Phone:</strong> 1234567890</p>
+      <p><strong>Email:</strong> abc@diasporasupport.com</p>
+      <p><strong>Address:</strong> Secunderabad, Arizona Heights</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 NRI Services India | Demo Website
+</footer>
+
+<script>
+  function openTab(tabId) {
+    const contents = document.querySelectorAll('.tab-content');
+    const buttons = document.querySelectorAll('nav button');
+    contents.forEach(c => c.classList.remove('active'));
+    buttons.forEach(b => b.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
